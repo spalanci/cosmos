@@ -1,0 +1,30 @@
+{
+  "name": "kozmos-kesif",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run api\" \"vite\"",
+    "dev:frontend": "vite",
+    "api": "node server/index.js",
+    "dev:all": "concurrently \"npm run api\" \"npm run dev\"",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "typescript": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+    ,"express": "latest",
+    "mysql2": "latest",
+    "dotenv": "latest",
+    "cors": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "concurrently": "latest"
+  }
+}

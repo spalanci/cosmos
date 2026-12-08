@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Kozmos",
+    "slug": "kozmos-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": { "backgroundColor": "#080c24" },
+    "android": { "package": "com.kozmos.kesif" },
+    "ios": { "bundleIdentifier": "com.kozmos.kesif" }
+  }
+}

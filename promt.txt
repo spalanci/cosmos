@@ -1,0 +1,15 @@
+
+
+Uzay terminolojisini ve detayları hakkında
+lise düzeyindeki öğrenciler için farkındalık oluşturması 
+için bir web sayfası planlanmaktadır. Bu web sayfasının
+frontend arayüzü olacaktır.
+Frontend için vite+react+type script teknolojisi kullanılacaktır.
+Örnek Menü yapısı:
+ - Eğitim & Etkileşim (Uzay terimleri, soru-cevap, quiz, Sanal Uzay Turu (3D/VR))
+ - Bilim & Keşif (Uzayla ilgili yeni keşifler, haberler vs..)
+ - Gezegenler
+ - Teknoloji & Mühendislik (Uzay teknolojisi için kullanılan ekipmanlar)
+ - Eğlence (Roket fırlatma oyunu, bulmaca)
+ - Hakkında
+ - İletişim
